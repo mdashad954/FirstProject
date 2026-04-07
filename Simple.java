@@ -1,5 +1,1 @@
-class Simple{
-public static void main(String args[])
-{
-System.out.println("Jecrc University");
-}}
+This is my second time update
